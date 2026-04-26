@@ -1,0 +1,111 @@
+.form-score {
+  background: linear-gradient(135deg, #1a2744 0%, #0f1929 100%);
+  border: 1px solid #00ff88;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.score-display {
+  text-align: center;
+}
+
+.score-number {
+  font-size: 64px;
+  font-weight: bold;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.score-label {
+  font-size: 12px;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.rep-counter {
+  text-align: center;
+  padding: 12px;
+  background: rgba(0, 255, 136, 0.1);
+  border-radius: 6px;
+  border-left: 3px solid #00ff88;
+}
+
+.rep-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #00ff88;
+}
+
+.rep-label {
+  font-size: 12px;
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+.phase-indicator {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.phase-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffff00;
+  text-transform: capitalize;
+}
+
+.phase-bar {
+  height: 4px;
+  background: rgba(255, 255, 0, 0.2);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+}
+
+.phase-dot {
+  width: 12px;
+  height: 12px;
+  background: #ffff00;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.score-ranges {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid #333;
+  padding-top: 12px;
+}
+
+.range {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.range.good { color: #00ff88; }
+.range.fair { color: #ffaa00; }
+.range.poor { color: #ff4444; }

@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    container_name: gymvision-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./backend:/app
+    networks:
+      - gymvision
+
+  frontend:
+    build: ./frontend
+    container_name: gymvision-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - gymvision
+
+networks:
+  gymvision:
+    driver: bridge

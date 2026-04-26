@@ -1,0 +1,26 @@
+{
+  "name": "Push-up",
+  "camera_view": "side",
+  "primary_angle": {
+    "name": "elbow_angle",
+    "joint1": 11,
+    "pivot": 13,
+    "joint2": 15,
+    "ideal_range": [45, 100],
+    "rep_trigger": 80,
+    "visibility_threshold": 0.6
+  },
+  "secondary_angles": [
+    {
+      "name": "shoulder_angle",
+      "joint1": 23,
+      "pivot": 11,
+      "joint2": 13,
+      "ideal_range": [60, 120],
+      "rep_trigger": 90,
+      "visibility_threshold": 0.6
+    }
+  ],
+  "preferred_side_only": false,
+  "reference_video_url": ""
+}

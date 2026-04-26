@@ -1,0 +1,26 @@
+{
+  "name": "Squat",
+  "camera_view": "side",
+  "primary_angle": {
+    "name": "knee_angle",
+    "joint1": 23,
+    "pivot": 25,
+    "joint2": 27,
+    "ideal_range": [70, 110],
+    "rep_trigger": 100,
+    "visibility_threshold": 0.6
+  },
+  "secondary_angles": [
+    {
+      "name": "hip_angle",
+      "joint1": 11,
+      "pivot": 23,
+      "joint2": 25,
+      "ideal_range": [70, 110],
+      "rep_trigger": 90,
+      "visibility_threshold": 0.6
+    }
+  ],
+  "preferred_side_only": false,
+  "reference_video_url": ""
+}

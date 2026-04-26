@@ -1,0 +1,26 @@
+{
+  "name": "Deadlift",
+  "camera_view": "side",
+  "primary_angle": {
+    "name": "back_angle",
+    "joint1": 12,
+    "pivot": 24,
+    "joint2": 26,
+    "ideal_range": [140, 180],
+    "rep_trigger": 160,
+    "visibility_threshold": 0.6
+  },
+  "secondary_angles": [
+    {
+      "name": "knee_angle",
+      "joint1": 24,
+      "pivot": 26,
+      "joint2": 28,
+      "ideal_range": [140, 180],
+      "rep_trigger": 160,
+      "visibility_threshold": 0.6
+    }
+  ],
+  "preferred_side_only": false,
+  "reference_video_url": ""
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bicep Curl",
+  "camera_view": "front",
+  "primary_angle": {
+    "name": "elbow_angle",
+    "joint1": 11,
+    "pivot": 13,
+    "joint2": 15,
+    "ideal_range": [20, 160],
+    "rep_trigger": 90,
+    "visibility_threshold": 0.65
+  },
+  "secondary_angles": [],
+  "preferred_side_only": true,
+  "reference_video_url": ""
+}
